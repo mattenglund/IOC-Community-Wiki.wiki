@@ -1,3 +1,1 @@
-Welcome to the wiki-testing
-***
- wiki!
+# Welcome to the lll Coin Wiki
