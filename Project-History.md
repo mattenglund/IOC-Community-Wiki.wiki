@@ -1,1 +1,3 @@
-Project History
+### Genesis Block
+Since the rise of the Bitcoin network in 2009, countless developers have embarked in the creation of copycat cryptocurrencies. Many of these had no single purpose of existence, while a few others attempted to improve on the path that Satoshi had proposed within his bitcoin whitepaper. Proposals to improve on this technology have since emerged. Looking to improve Bitcoin with a more energy efficient cryptocurrency, Scott Nadal and Sunny King released a whitepaper for a proof of stake blockchain currency named Peercoin. Inspired by Sunny King,  After years of POS proof of concept testing and blockchain penetration testing, the I/O Digital dev team lead by it's founder Joel Bosh, devised a unique approach to POS and the first I/O Coin Genesis block was mined on July 23, 2014. 
+
