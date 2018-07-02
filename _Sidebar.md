@@ -4,7 +4,7 @@
 * [Roadmap](https://github.com/mattenglund/wiki-testing/wiki/Roadmap)
 * [Social Media](https://github.com/mattenglund/wiki-testing/wiki/Social-Media)
 * [Branding Standards and Graphics](https://github.com/mattenglund/wiki-testing/wiki/Branding-Standards-and-Graphics)
-* API Documentation
-* DApps Development Projects
+* [API Documentation](https://github.com/mattenglund/wiki-testing/wiki/API-Documentation)
+* [DApps Development Projects](https://github.com/mattenglund/wiki-testing/wiki/DApps-Development-Projects)
 * [When Moon?](https://github.com/mattenglund/wiki-testing/wiki/When-Moon%3F)
-* General Disclaimer
+* [General Disclaimer](https://github.com/mattenglund/wiki-testing/wiki/General-Disclaimer)
