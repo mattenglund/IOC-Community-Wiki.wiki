@@ -7,5 +7,5 @@ I/O Coin is an ongoing open source blockchain ecosystem project currently being 
 Quick Hits
 
 * [I/O Coin Website](iocoin.io)
-* [I/O Digital Foundation Website](iodigital.io)
 * [Block Explorer](https://chainz.cryptoid.info/ioc/)
+* [Wallets](https://github.com/IOCoin/DIONS/releases)
