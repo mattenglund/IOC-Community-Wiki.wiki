@@ -4,8 +4,8 @@ I/O Coin is an ongoing open source blockchain ecosystem project currently being 
 
 ***
 
-Quick Hits
+Quick Links
 
 * [I/O Coin Website](https://iocoin.io)
-* [Block Explorer](https://chainz.cryptoid.info/ioc/)
 * [Wallet Downloads](https://github.com/IOCoin/DIONS/releases)
+* [Block Explorer](https://chainz.cryptoid.info/ioc/)
