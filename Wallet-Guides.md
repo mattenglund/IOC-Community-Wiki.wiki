@@ -1,4 +1,4 @@
-Page updated 7/2/2018
+###### > Page updated 7/2/2018
 
 ### Wallet links and Guides
 #### Wallet links and guides
