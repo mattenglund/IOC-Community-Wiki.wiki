@@ -8,4 +8,4 @@ Quick Hits
 
 * [I/O Coin Website](iocoin.io)
 * [Block Explorer](https://chainz.cryptoid.info/ioc/)
-* [Wallets](https://github.com/IOCoin/DIONS/releases)
+* [Wallet Downloads](https://github.com/IOCoin/DIONS/releases)
