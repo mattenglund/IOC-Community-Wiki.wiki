@@ -1,5 +1,5 @@
 * [Home](https://github.com/mattenglund/wiki-testing/wiki)
-* I/O Digital Foundation
+* [I/O Digital Foundation](https://github.com/mattenglund/wiki-testing/wiki/IO-Digital-Foundation)
 * Wallet Guides
 * Roadmap
 * Social Media
