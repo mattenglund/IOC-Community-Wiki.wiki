@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/mattenglund/wiki-testing/wiki)
 * I/O Digital Foundation
 * Wallet Guides
 * Roadmap
