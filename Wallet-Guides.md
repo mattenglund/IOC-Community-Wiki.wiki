@@ -20,3 +20,6 @@ Coming soon
 
 ## Bootstrap Blockchain Files
 Bootstrap files are available from the Wallet Releases as well. The files are labeled IOC-BOOTSTRAP.zip. Before using the bootstrap files or modifying any files, make sure you back up your wallet.dat file securely. To use the bootstrap files, simply close the wallet, stop the daemon, and unzip the files into your installation folder (examples above); overwriting when prompted. Restart the wallet and let the chain sync the rest of the way.
+
+## Adding Nodes
+If your wallet does not pick up connections after initial install, please close your wallet and stop the daemon. Then manually add nodes to your iocoin.conf file. The iocoin.conf file should be opened in a text editor (notepad, nano, etc.) and the complete node list pasted below your rpcuser and rpcpassword lines. The nodes list is located by clicking on the top node list button at the [block explorer.](https://chainz.cryptoid.info/ioc/#!network)
