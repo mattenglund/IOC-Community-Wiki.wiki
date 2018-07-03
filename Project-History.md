@@ -1,7 +1,7 @@
-### Genesis Block
+## Genesis Block
 Since the rise of the Bitcoin network in 2009, countless developers have embarked in the creation of copycat cryptocurrencies. Many of these had no single purpose of existence, while a few others attempted to improve on the path that Satoshi had proposed within his bitcoin whitepaper. Proposals to improve on this technology have since emerged. Looking to improve Bitcoin with a more energy efficient cryptocurrency, Scott Nadal and Sunny King released a whitepaper for a proof of stake blockchain currency named Peercoin. Inspired by Sunny King, after years of POS proof of concept testing and blockchain penetration testing, the I/O Digital dev team, lead by it's founder Joel Bosh, devised a unique approach to POS and the first I/O Coin Genesis block was mined on July 23, 2014. 
 
-### Fair Launch
+## Fair Launch
 In looking at both protocols for the I/O Coin cryptocurrency Blockchain, and refusing to ICO to facilitate adoption, the development team opted for a Fair Launch. To ensure fair distribution, I/O Coin was launched via X11 Proof of Work mining and after 14 days, the blockchain was successfully  transitioned to its unique Proof of Stake I/O.  It is a volume controlled blockchain, enjoying almost instant transfers, 60 second block times and under 30 second confirmations. After 3 years of hard testing and 100% uptime, the development team was ready to test its boundaries and pushed for a major upgrade.
 
 ### DIONS
