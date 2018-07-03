@@ -1,5 +1,5 @@
 * [Home](https://github.com/mattenglund/wiki-testing/wiki)
-* [Recent News/Events](https://github.com/mattenglund/wiki-testing/wiki/Recent-News-and-Events)
+* [Recent News](https://github.com/mattenglund/wiki-testing/wiki/Recent-News)
 * [Project History](https://github.com/mattenglund/wiki-testing/wiki/Project-History)
 * [I/O Digital Foundation](https://github.com/mattenglund/wiki-testing/wiki/IO-Digital-Foundation)
 * [Wallet Guides](https://github.com/mattenglund/wiki-testing/wiki/Wallet-Guides)
