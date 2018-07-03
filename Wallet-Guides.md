@@ -3,7 +3,7 @@ All I/O Coin wallet installation files can be found within the I/O Coin Github [
 We're hoping the following guides will help carry you through the installation processes. If there are troubleshooting questions, please visit our [Telegram Support Channel.](https://web.telegram.org/#/im?p=@iodigitalsupport) 
 
 ## Windows 10
-Please reference the github Wallet Releases link above. The Windows 10 wallet file ends with .exe. Download and install the wallet as prompted with the install menus. Below is an example of the default wallet installation folder. (Username is blacked out)
+Please reference the github Wallet Releases link above. The Windows 10 wallet file ends with .exe. Download and install the wallet as prompted with the install menus. Below is an example of the default wallet installation folder and file structure. (Username is blacked out)
 ![](https://github.com/mattenglund/wiki-testing/blob/master/windowsinstallfolder.png)
 
 The default folder for the daemon (iocoind.exe) is `C:\Program Files (x86)\DIONS HTML5 Wallet`
