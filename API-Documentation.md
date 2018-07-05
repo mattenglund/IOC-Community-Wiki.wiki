@@ -1,1 +1,1 @@
-The I/O Coin Blockchain API Documentation can be found on this Github [link.](https://github.com/IOCoin/DIONS/blob/552f4816d18a0385f2105d515b7971ddcccfa05c/doc/IOC%20API%20technical%20documentation%20-%20Stealth%20(V.2).pdf)
+The I/O Coin Blockchain API Documentation can be found within our Github [link.](https://github.com/IOCoin/DIONS/blob/552f4816d18a0385f2105d515b7971ddcccfa05c/doc/IOC%20API%20technical%20documentation%20-%20Stealth%20(V.2).pdf)
