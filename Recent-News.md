@@ -6,6 +6,8 @@ June 13, 2018 - [I/O Coin New York City Keynote Summary](https://www.youtube.com
 
 ### Articles
 
+July 6, 2018 - [Digax.com Exchange Assets Under Review](https://medium.com/@digax/assets-under-review-ea8ab78d6ec7)
+
 June 20, 2018 - [ATM-Style Machines to Bring Blockchain to the Masses](https://www.the-blockchain.com/2018/06/21/dapp-machines-will-bring-blockchain/)
 
 June 14, 2018 - [Medium Post Summary - I/O Coin New York City World Bitcoin Forum Keynote by Joel Bosh](https://medium.com/@wizrig/i-o-coin-new-york-city-world-bitcoin-forum-keynote-by-joel-bosh-9a5c6f02d3a1)
