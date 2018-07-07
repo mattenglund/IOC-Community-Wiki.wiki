@@ -22,6 +22,11 @@ These steps will help guide you through set up the headless daemon client for th
 
 3. `chmod +x DIONS-Ragnorok-v5.0.0.0-g59d7285`
 
+Sample folder structure and wallet sync
+![Wallet Folder Structure](https://github.com/mattenglund/wiki-testing/blob/master/debiancap3.png)
+![Wallet Synced](https://github.com/mattenglund/wiki-testing/blob/master/debiancap1.png)
+
+
 ## Raspberry Pi 3 (Headless community supported) ++Work in Progress++
 Raspberry Pi is not an official release but does work with the help of the community.
 ___Coming soon
