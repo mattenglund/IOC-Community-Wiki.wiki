@@ -16,9 +16,11 @@ Coming soon
 ## Debian Linux (Headless Terminal Guide) ++Work in Progress++
 These steps will help guide you through set up the headless daemon client for the Ragnorok version in Debian. Debian is officially supported by the project but other distros are not at this time. Community members may be able to help with other distros. Sudo privileges are required.
 
-`cd /home/user/Downloads` </p>
-`wget https://github.com/IOCoin/DIONS/releases/tag/DIONS-Ragnorok-v5.0.0.0-g59d7285` </p> 
-`chmod +x DIONS-Ragnorok-v5.0.0.0-g59d7285` </p>
+1. `cd /home/user/Downloads`
+
+2. `wget https://github.com/IOCoin/DIONS/releases/tag/DIONS-Ragnorok-v5.0.0.0-g59d7285`
+
+3. `chmod +x DIONS-Ragnorok-v5.0.0.0-g59d7285`
 
 ## Raspberry Pi 3 (Headless community supported) ++Work in Progress++
 Raspberry Pi is not an official release but does work with the help of the community.
