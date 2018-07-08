@@ -12,3 +12,4 @@ June 20, 2018 - [ATM-Style Machines to Bring Blockchain to the Masses](https://w
 
 June 14, 2018 - [Medium Post Summary - I/O Coin New York City World Bitcoin Forum Keynote by Joel Bosh](https://medium.com/@wizrig/i-o-coin-new-york-city-world-bitcoin-forum-keynote-by-joel-bosh-9a5c6f02d3a1)
 
+February 22, 2018 - [Blockbid Cryptocurrency Exchange: Official Beta Launch & Coin Listing Announcement](https://medium.com/@blockbid/blockbid-cryptocurrency-exchange-official-beta-launch-coin-listing-announcement-23f2a6ca5975)
