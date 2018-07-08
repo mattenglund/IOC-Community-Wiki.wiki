@@ -4,8 +4,8 @@
 Features:
 
 * Symbol: IOC
-* 16 Million POW coins
-* 22 Million total coins
+* ~17 Million current coin supply
+* ~22 Million future coin supply total
 * 4 MB Blocks
 * 2 MB Data Cap
 * 60 second blocktime
