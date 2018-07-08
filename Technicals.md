@@ -1,5 +1,3 @@
-Technical Information about the project in one view
-
 ## I/O Coin - DIONS (Decentralized Input Output Name Server)
 ### I/O Coin is a POS CiPher-Based Blockchain
 
