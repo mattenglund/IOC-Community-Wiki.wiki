@@ -3,6 +3,7 @@
 ### Videos
 
 June 13, 2018 - [I/O Coin New York City Keynote Summary](https://www.youtube.com/watch?v=ubVsF8FxchM)
+February 8, 2018 - [I/O Coin Miami Keynote Summary](https://www.youtube.com/watch?v=ztAChlHg-Ow&t=)
 
 ### Articles
 
