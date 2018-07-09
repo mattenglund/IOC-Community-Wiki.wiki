@@ -61,8 +61,7 @@ Getinfo - `iocoind getinfo`
 
 
 ## Raspberry Pi 3 (Headless community supported) ++Work in Progress++
-Raspberry Pi is not an official release but does work with the help of the community.
-___Coming soon
+Raspberry Pi is not an official release but does work with the help of the community. Coming soon
 
 ## Bootstrap Blockchain Files
 Bootstrap files are available from the Wallet Releases as well. The files are labeled IOC-BOOTSTRAP.zip. Before using the bootstrap files or modifying any files, make sure you back up your wallet.dat file securely. To use the bootstrap files, simply close the wallet, stop the daemon, and unzip the files into your installation folder (examples above); overwriting when prompted. Restart the wallet and let the chain sync the rest of the way.
