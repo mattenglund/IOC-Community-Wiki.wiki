@@ -26,6 +26,9 @@ These steps will help guide you through set up the headless daemon client for th
 
 There will be a feedback message in the terminal stating the daemon was installed as sampled in the picture.
 
+![](https://github.com/mattenglund/wiki-testing/blob/master/debiancap1.png)
+
+
 ## ***************PASTE THE TERMINAL PICTURE HERE
 
 You may be prompted to create an iocoin.conf file with rpcuser and rpcpassword. Create the iocoin.conf file with the following command
