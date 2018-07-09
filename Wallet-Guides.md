@@ -70,6 +70,6 @@ Bootstrap files are available from the Wallet Releases as well. The files are la
 ## Adding Nodes
 If your wallet does not pick up connections after initial install, please close your wallet and stop the daemon. Then manually add nodes to your iocoin.conf file. The iocoin.conf file should be opened in a text editor (notepad, nano, etc.) and the complete node list pasted below your rpcuser and rpcpassword lines. The nodes list is located by clicking on the top node list button at the [block explorer.](https://chainz.cryptoid.info/ioc/#!network) 
 
-![](https://github.com/mattenglund/wiki-testing/blob/master/debiancap4.png)
+![](https://github.com/mattenglund/wiki-testing/blob/master/nodes.png)
 
 After you've saved the changes in your iocoin.conf file, close the file and open the I/O Coin wallet. The wallet should start picking up connections and syncing the blockchain.
