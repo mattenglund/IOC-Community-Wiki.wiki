@@ -1,7 +1,7 @@
 ### Dapps Development Projects
 
-Usagi Panzer
+#### Usagi Panzer
 
-Star I/O
+#### Star I/O
 
-insert links when available
+Information coming soon
