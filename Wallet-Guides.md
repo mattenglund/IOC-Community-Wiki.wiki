@@ -13,7 +13,7 @@ When using the wallet for the first time, please allow the wallet to pick up con
 ## Mac OSX Sierra ++Work in Progress++
 Coming soon
 
-## Debian Linux (Headless Terminal Guide) ++Work in Progress++
+## Debian Linux (Headless Terminal)
 These steps will help guide you through set up the headless daemon client for the Ragnorok version in Debian. Debian is officially supported by the project but other distros are not at this time. Community members may be able to help with other distros. Sudo privileges are required.
 
 `cd /home/user/Downloads`
