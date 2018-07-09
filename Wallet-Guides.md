@@ -28,10 +28,15 @@ There will be a feedback message in the terminal stating the daemon was installe
 
 ![](https://github.com/mattenglund/wiki-testing/blob/master/debiancap1.png)
 
+Then run the daemon. Running the daemon will create the folder structures.
 
-## ***************PASTE THE TERMINAL PICTURE HERE
+`iocoind`
 
-You may be prompted to create an iocoin.conf file with rpcuser and rpcpassword. Create the iocoin.conf file with the following command
+You will be prompted to create an iocoin.conf file with rpcuser and rpcpassword as seen from the terminal feedback. 
+
+![](https://github.com/mattenglund/wiki-testing/blob/master/debiancap2.png)
+
+Create the iocoin.conf file using nano. You may use any user and password you desire.
 
 `nano /home/USERNAME/.iocoin/iocoin.conf`
 
