@@ -36,11 +36,12 @@ You will be prompted to create an iocoin.conf file with rpcuser and rpcpassword 
 
 ![](https://github.com/mattenglund/wiki-testing/blob/master/debiancap2.png)
 
-Create the iocoin.conf file using nano. You may use any user and password you desire.
+Create the iocoin.conf file using nano. Copy and paste the rpcuser and rpcpassword into the iocoin.conf file.
 
 `nano /home/USERNAME/.iocoin/iocoin.conf`
 
-Sample folder structure and wallet sync
+Sample folder structure after creating the iocoin.conf file.
+
 ![Wallet Folder Structure](https://github.com/mattenglund/wiki-testing/blob/master/debiancap3.png)
 
 
