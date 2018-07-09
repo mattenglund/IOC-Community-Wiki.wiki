@@ -24,13 +24,16 @@ These steps will help guide you through set up the headless daemon client for th
 
 4. `./dions-ragnorok-deb.sh`
 
+There will be a feedback message in the terminal stating the daemon was installed as sampled in the picture.
+
+## ***************PASTE THE TERMINAL PICTURE HERE
+
 You may be prompted to create an iocoin.conf file with rpcuser and rpcpassword. Create the iocoin.conf file with the following command
 
 `nano /home/USERNAME/.iocoin/iocoin.conf`
 
 Sample folder structure and wallet sync
 ![Wallet Folder Structure](https://github.com/mattenglund/wiki-testing/blob/master/debiancap3.png)
-![Wallet Synced](https://github.com/mattenglund/wiki-testing/blob/master/debiancap1.png)
 
 
 ## Raspberry Pi 3 (Headless community supported) ++Work in Progress++
