@@ -1,4 +1,4 @@
-Include development picture from iocoin.io and key colors. Create infographic
+### Current 2018 Roadmap
 
 ![](https://github.com/mattenglund/wiki-testing/blob/master/roadmap2018screen.PNG)
 
