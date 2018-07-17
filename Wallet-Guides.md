@@ -24,7 +24,7 @@ These steps will help guide you through set up the headless daemon client for th
 
 `./dions-sirius-deb.sh`
 
-There will be a feedback message in the terminal stating the daemon was installed as sampled in the picture.
+There will be a feedback message in the terminal stating the daemon was installed as sampled in the picture. Screenshots reference Ragnorok version but are similar for newer versions.
 
 ![](https://github.com/mattenglund/wiki-testing/blob/master/debiancap1.png)
 
