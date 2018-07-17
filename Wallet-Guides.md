@@ -18,11 +18,11 @@ These steps will help guide you through set up the headless daemon client for th
 
 `cd /home/user/Downloads`
 
-`wget https://github.com/IOCoin/DIONS/releases/download/DIONS-Ragnorok-v5.0.0.0-g59d7285/dions-daemon-ragnorok-deb.sh`
+`wget https://github.com/IOCoin/DIONS/releases/download/DIONS-SIRIUS-v5.0.0.0-g2e0786a/dions-demon-sirius-deb.sh`
 
-`chmod +x dions-daemon-ragnorok-deb.sh`
+`chmod +x dions-daemon-sirius-deb.sh`
 
-`./dions-ragnorok-deb.sh`
+`./dions-sirius-deb.sh`
 
 There will be a feedback message in the terminal stating the daemon was installed as sampled in the picture.
 
