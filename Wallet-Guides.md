@@ -22,7 +22,7 @@ These steps will help guide you through set up the headless daemon client for th
 
 `chmod +x dions-daemon-sirius-deb.sh`
 
-`./dions-sirius-deb.sh`
+`sudo ./dions-sirius-deb.sh`
 
 There will be a feedback message in the terminal stating the daemon was installed as sampled in the picture. Screenshots reference Ragnorok version but are similar for newer versions.
 
