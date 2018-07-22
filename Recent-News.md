@@ -8,6 +8,8 @@ February 8, 2018 - [I/O Coin North American Bitcoin Conference Keynote Presentat
 
 ### Articles
 
+July 18, 2018 - [I/O Coin (IOC) Community Awareness Campaign](https://medium.com/@richardgroen/i-o-coin-ioc-awareness-campaign-bb22e1f6ee2d)
+
 July 6, 2018 - [Digax.com Exchange Assets Under Review](https://medium.com/@digax/assets-under-review-ea8ab78d6ec7)
 
 June 20, 2018 - [ATM-Style Machines to Bring Blockchain to the Masses](https://www.the-blockchain.com/2018/06/21/dapp-machines-will-bring-blockchain/)
