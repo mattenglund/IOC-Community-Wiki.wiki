@@ -72,3 +72,6 @@ If your wallet does not pick up connections after initial install, please close 
 ![](https://github.com/mattenglund/wiki-testing/blob/master/nodes.png)
 
 After you've saved the changes in your iocoin.conf file, close the file and open the I/O Coin wallet. The wallet should start picking up connections and syncing the blockchain.
+
+## Upgrading from Protocol 60021 to 60022
+*Working on compiling information to make the script update easy. This is a one-time script wallet update coming from the Orange version of the wallet to Cochise and beyond. At the time of this wiki entry, Sirius is the most recent wallet and it is protocol version 60022.* More to come soon
