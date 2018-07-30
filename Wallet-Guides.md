@@ -8,7 +8,7 @@ Please reference the github Wallet Releases link above. The Windows 10 wallet fi
 
 The default folder for the daemon (iocoind.exe) is `C:\Program Files (x86)\DIONS HTML5 Wallet`
 
-When using the wallet for the first time, please allow the wallet to pick up connections and sync the blockchain completely before trying to send coins to the wallet. This process can take days to sync the blockchain since it is over four years of history. If your wallet does not pick up connections, please see the section below to add nodes manually to the iocoin.conf file.</p> 
+When using the wallet for the first time, please allow the wallet to pick up connections and sync the blockchain completely before trying to send coins to the wallet. This process can take days to sync the blockchain since it is over four years of history. </p> 
 
 ## Mac OSX Sierra ++Work in Progress++
 Coming soon
@@ -65,13 +65,6 @@ Raspberry Pi is not an official release but does work with the help of the commu
 
 ## Bootstrap Blockchain Files
 Bootstrap files are available from the Wallet Releases as well. The files are labeled IOC-BOOTSTRAP.zip. Before using the bootstrap files or modifying any files, make sure you back up your wallet.dat file securely. To use the bootstrap files, simply close the wallet, stop the daemon, and unzip the files into your installation folder (examples above); overwriting when prompted. Restart the wallet and let the chain sync the rest of the way.
-
-## Adding Nodes
-If your wallet does not pick up connections after initial install, please close your wallet and stop the daemon. Then manually add nodes to your iocoin.conf file. The iocoin.conf file should be opened in a text editor (notepad, nano, etc.) and the complete node list pasted below your rpcuser and rpcpassword lines. The nodes list is located by clicking on the top node list button at the [block explorer.](https://chainz.cryptoid.info/ioc/#!network) 
-
-![](https://github.com/mattenglund/wiki-testing/blob/master/nodes.png)
-
-After you've saved the changes in your iocoin.conf file, close the file and open the I/O Coin wallet. The wallet should start picking up connections and syncing the blockchain.
 
 ## Upgrading from Protocol 60021 to 60022
 *Working on compiling information to make the script update easy. This is a one-time script wallet update coming from the Orange version of the wallet to Cochise and beyond. At the time of this wiki entry, Sirius is the most recent wallet and it is protocol version 60022.* More to come soon
