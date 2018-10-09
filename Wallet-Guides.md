@@ -50,7 +50,7 @@ Sample folder structure after creating the iocoin.conf file.
 
 Now that the iocoin.conf file has been created, go ahead and start the daemon again with `iocoind`. Now that the daemon is running in the terminal window, reopen a different terminal window. We will work with this new terminal window to interact with the iocoind daemon.
 
-Useful Commands:
+Useful Commands: *always include `iocoind` in front of the command* ex. `iocoind getinfo`
 
 `iocoind` - start the daemon
 
