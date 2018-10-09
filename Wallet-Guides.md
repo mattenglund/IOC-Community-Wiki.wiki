@@ -42,7 +42,7 @@ Create the iocoin.conf file using nano. Copy and paste the rpcuser and rpcpasswo
 
 While in the nano text editor, input your user and password information. Also, input the supernode information as seen in the sample screenshot below.
 
-![iocoin.conf structure](https://github.com/mattenglund/wiki-testing/blob/master/iocoinconf.png)
+
 
 Sample folder structure after creating the iocoin.conf file.
 
