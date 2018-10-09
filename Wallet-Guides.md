@@ -66,7 +66,7 @@ Useful Commands: ALWAYS INCLUDE `iocoind` IN FRONT OF COMMAND ex. `iocoind getin
 
 `getstakinginfo` - displays mining and staking information
 
-`sendtoaddress <walletaddress> <amount>` - send coins from wallet ex. `iocoind sendtoaddress idDUb8WvqkG9k2zPn442yWDVEe83HKKDCj 10` *IODigital Foundation donation address*
+`sendtoaddress <walletaddress> <amount>` - send coins from wallet and displays the txid ex. `iocoind sendtoaddress idDUb8WvqkG9k2zPn442yWDVEe83HKKDCj 10` *IODigital Foundation donation address*
 
 `validateaddress <walletaddress>` - display valid wallet address information
 
