@@ -66,7 +66,7 @@ Useful Commands: ALWAYS INCLUDE `iocoind` IN FRONT OF COMMAND ex. `iocoind getin
 
 `getstakinginfo` - displays mining and staking information
 
-`sendtoaddress <iocaddress> <amount>` - send coins from wallet ex. `iocoind sendtoaddress idDUb8WvqkG9k2zPn442yWDVEe83HKKDCj 10`
+`sendtoaddress <iocaddress> <amount>` - send coins from wallet ex. `iocoind sendtoaddress idDUb8WvqkG9k2zPn442yWDVEe83HKKDCj 10` (IODigital Foundation donation address)
 
 ## Raspberry Pi 3 (Headless community supported) ++Work in Progress++
 Raspberry Pi is not an official release but does work with the help of the community. Coming soon
