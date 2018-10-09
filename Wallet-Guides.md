@@ -56,19 +56,20 @@ Useful Commands: ALWAYS INCLUDE `iocoind` IN FRONT OF COMMAND ex. `iocoind getin
 
 `iocoind stop` - stop the daemon
 
-`getinfo` - get quick chain info
+`getinfo` - get complete chain information
 
-`backupwallet <folder path> - creates backup wallet.dat file at specific folder location ex. `iocoind /home/matt/Downloads`
+`backupwallet <folder path>` - creates backup wallet.dat file at specific folder location ex. `iocoind /home/matt/Downloads`
 
-Getinfo - `iocoind getinfo`
+`dumpprivkey <walletaddress>` - displays private key within terminal
 
+`getnewaddress` - generates new address
 
+`getstakinginfo` - displays mining and staking information
+
+`sendtoaddress <iocaddress> <amount>` - send coins from wallet ex. `iocoind sendtoaddress idDUb8WvqkG9k2zPn442yWDVEe83HKKDCj 10`
 
 ## Raspberry Pi 3 (Headless community supported) ++Work in Progress++
 Raspberry Pi is not an official release but does work with the help of the community. Coming soon
 
 ## Bootstrap Blockchain Files
 Bootstrap files are available from the Wallet Releases as well. The files are labeled IOC-BOOTSTRAP.zip. Before using the bootstrap files or modifying any files, make sure you back up your wallet.dat file securely. To use the bootstrap files, simply close the wallet, stop the daemon, and unzip the files into your installation folder (examples above); overwriting when prompted. Restart the wallet and let the chain sync the rest of the way.
-
-## Upgrading from Protocol 60021 to 60022
-*Working on compiling information to make the script update easy. This is a one-time script wallet update coming from the Orange version of the wallet to Cochise and beyond. At the time of this wiki entry, Sirius is the most recent wallet and it is protocol version 60022.* More to come soon
