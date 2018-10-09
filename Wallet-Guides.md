@@ -52,8 +52,6 @@ Now that the iocoin.conf file has been created, go ahead and start the daemon ag
 
 `iocoind getinfo`
 
-Depending on the terminal feedback, there may or may not be connections. If there are connections and blocks, your blockchain file is syncing and we need to wait for it to fully sync before further use. If you are not picking up connections or blocks, we need to add nodes to the iocoin.conf file. See the Adding Nodes section at the bottom of this page. Also, if you want to use the blockchain bootstrap files to sync, you may use those files at this time. Just be sure to stop the daemon before making any changes to files.
-
 Useful Commands:
 
 Start the daemon - `iocoind`
