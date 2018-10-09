@@ -40,6 +40,10 @@ Create the iocoin.conf file using nano. Copy and paste the rpcuser and rpcpasswo
 
 `nano /home/USERNAME/.iocoin/iocoin.conf`
 
+While in the nano text editor, input your user and password information. Also, input the supernode information as seen in the sample screenshot below.
+
+![iocoin.conf structure](https://github.com/mattenglund/wiki-testing/blob/master/iocoinconf.png)
+
 Sample folder structure after creating the iocoin.conf file.
 
 ![Wallet Folder Structure](https://github.com/mattenglund/wiki-testing/blob/master/debiancap3.png)
