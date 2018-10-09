@@ -58,7 +58,7 @@ Useful Commands: ALWAYS INCLUDE `iocoind` IN FRONT OF COMMAND ex. `iocoind getin
 
 `getinfo` - get complete chain information
 
-`backupwallet <folder path>` - creates backup wallet.dat file at specific folder location ex. `iocoind /home/matt/Downloads`
+`backupwallet <folder path>` - creates backup wallet.dat file at specific folder location ex. `iocoind backupwallet /home/matt/Downloads`
 
 `dumpprivkey <walletaddress>` - displays private key within terminal
 
