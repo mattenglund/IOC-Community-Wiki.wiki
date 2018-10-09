@@ -54,11 +54,11 @@ Useful Commands: ALWAYS INCLUDE `iocoind` IN FRONT OF COMMAND ex. `iocoind getin
 
 `iocoind` - start the daemon
 
+`iocoind stop` - stop the daemon
+
 `getinfo` - get quick chain info
 
-Start the daemon - `iocoind`
-
-Stop the daemon - `iocoind stop`
+`backupwallet <folder path> - creates backup wallet.dat file at specific folder location ex. `iocoind /home/matt/Downloads`
 
 Getinfo - `iocoind getinfo`
 
