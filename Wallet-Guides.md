@@ -48,12 +48,12 @@ Sample folder structure after creating the iocoin.conf file.
 
 ![Wallet Folder Structure](https://github.com/mattenglund/wiki-testing/blob/master/debiancap3.png)
 
-Now that the iocoin.conf file has been created, go ahead and start the daemon again with `iocoind`. Wait a couple minutes and then close the terminal window and reopen a different terminal window. We will check for connections and block count with the following command.
-
-`iocoind getinfo`
+Now that the iocoin.conf file has been created, go ahead and start the daemon again with `iocoind`. Now that the daemon is running in the terminal window, reopen a different terminal window. We will work with this new terminal window to interact with the iocoind daemon.
 
 Useful Commands:
 
+`iocoind` - start the daemon
+`getinfo` - get quick chain info
 Start the daemon - `iocoind`
 
 Stop the daemon - `iocoind stop`
