@@ -70,7 +70,7 @@ Useful Commands: ALWAYS INCLUDE `iocoind` IN FRONT OF COMMAND ex. `iocoind getin
 
 `validateaddress <walletaddress>` - display valid wallet address information
 
-`walletpassphrase <passphrase> <timeout> true` - unlocks wallet for <timeout> seconds
+`walletpassphrase <passphrase> <timeout> true` - unlocks wallet for the timeout seconds for staking
 
 ## Raspberry Pi 3 (Headless community supported) ++Work in Progress++
 Raspberry Pi is not an official release but does work with the help of the community. Coming soon
