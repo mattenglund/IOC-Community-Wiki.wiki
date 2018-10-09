@@ -53,7 +53,9 @@ Now that the iocoin.conf file has been created, go ahead and start the daemon ag
 Useful Commands:
 
 `iocoind` - start the daemon
+
 `getinfo` - get quick chain info
+
 Start the daemon - `iocoind`
 
 Stop the daemon - `iocoind stop`
