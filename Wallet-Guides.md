@@ -14,7 +14,7 @@ When using the wallet for the first time, please allow the wallet to pick up con
 Coming soon
 
 ## Debian Linux (Headless Terminal)
-These steps will help guide you through set up the headless daemon client for the Ragnorok version in Debian. Debian is officially supported by the project but other distros are not at this time. Community members may be able to help with other distros. Sudo privileges are required.
+These steps will help guide you through set up the headless daemon client for the Sirius version in Debian. Debian is officially supported by the project but other distros are not at this time. Community members may be able to help with other distros. Sudo privileges are required.
 
 `cd /home/user/Downloads`
 
