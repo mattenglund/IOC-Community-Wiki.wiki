@@ -87,7 +87,7 @@ Quick reference list of dependency commands
 `sudo apt-get install libqrencode-dev`
 
 ## Raspberry Pi 3 (Headless Terminal)
-The Raspberry Pi does not have an officially supported release from the core team. However, it can be compiled from source and ran using the terminal and cli commands similar to the official Debian release above. This guide assumes a fresh install of Raspbian Stretch and direct access to the Raspberry Pi via ssh connection or direct interaction with the terminal.
+The Raspberry Pi does not have an officially supported release from the core team. However, it can be compiled from source and ran using the terminal and cli commands similar to the official Debian release above. This guide assumes a fresh install of Raspbian Stretch (specifically 10-09-18 raspbian-stretch-lite) and direct access to the Raspberry Pi via ssh connection or direct interaction with the terminal.
 
 ## Mac OSX Sierra ++Work in Progress++
 Coming soon
