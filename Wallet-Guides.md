@@ -87,10 +87,22 @@ Quick reference list of dependency commands
 `sudo apt-get install libqrencode-dev`
 
 ## Raspberry Pi 3 (Headless Terminal)
-The Raspberry Pi does not have an officially supported release from the core team. However, it can be compiled from source and ran using the terminal and cli commands similar to the official Debian release above. This guide assumes a fresh install of Raspbian Jessie [(specifically 07-05-17 Raspian Jessie Lite)](http://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2017-07-05/) and direct access to the Raspberry Pi via ssh connection or direct interaction with the terminal. Use Raspian Jessie and not Raspian Stretch!
+The Raspberry Pi does not have an officially supported release from the core team. However, the v.1 compiled daemon can be downloaded [here.](https://github.com/mattenglund/IOC-Community-Wiki/releases/tag/RaspPi_Daemon_v.1). This guide assumes a fresh install of Raspbian Jessie (do not use Raspian Stretch) [(specifically 07-05-17 Raspian Jessie Lite)](http://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2017-07-05/) and direct access to the Raspberry Pi via ssh connection or direct interaction via terminal. Raspberry Pi security settings are outside the scope of this guide.
 
-## Mac OSX Sierra ++Work in Progress++
-Coming soon
+Let's begin by downloading the daemon at the link above with the following command. This will download the daemon zip file into your `/home/username` folder. Usually it is home/pi if you've not created a new user account on your pi.
+
+`cd && sudo wget https://github.com/mattenglund/IOC-Community-Wiki/releases/download/RaspPi_Daemon_v.1/ioc_rasppi_daemon_sirius_v.1_10-15-18.zip`
+
+Unzip the zip file by using  
+`unzip ioc_rasppi_daemon_sirius_v.1_10-15-18.zip`
+
+Now change the permissions of the iocoind daemon file  
+`sudo chmod 777 iocoind`
+
+Copy `iocoind` into your `usr/local/bin/` folder with  
+`sudo cp iocoind /usr/local/bin/`
+
+Now we are ready to run the daemon for the first time. Please refer to the above Debian guide now as the process is the same. It is time to create and modify the iocoin.conf file.
 
 ## Bootstrap Blockchain Files
 Bootstrap files are available from the Wallet Releases as well. The files are labeled IOC-BOOTSTRAP.zip. Before using the bootstrap files or modifying any files, make sure you back up your wallet.dat file securely. To use the bootstrap files, simply close the wallet, stop the daemon, and unzip the files into your installation folder (examples above); overwriting when prompted. Restart the wallet and let the chain sync the rest of the way.
