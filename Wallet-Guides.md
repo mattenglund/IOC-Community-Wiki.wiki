@@ -79,7 +79,7 @@ ALWAYS INCLUDE `iocoind` IN FRONT OF COMMAND ex. `iocoind getinfo`
 
 `walletpassphrase <passphrase> <timeout> true` - unlocks wallet for the timeout seconds for staking
 
-Quick reference list of dependency commands  
+Quick reference list of dependency packages  
 `sudo apt-get install build-essential`  
 `sudo apt-get install libssl-dev`  
 `sudo apt-get install libdb++-dev`  
