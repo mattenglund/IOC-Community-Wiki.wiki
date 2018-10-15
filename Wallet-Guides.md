@@ -84,7 +84,8 @@ Quick reference list of dependency commands
 `sudo apt-get install libssl-dev`  
 `sudo apt-get install libdb++-dev`  
 `sudo apt-get install libboost-all-dev`  
-`sudo apt-get install libqrencode-dev`
+`sudo apt-get install libqrencode-dev`  
+`sudo apt-get install libminiupnpc-dev`
 
 ## Raspberry Pi 3 (Headless Terminal)
 The Raspberry Pi does not have an officially supported release from the core team. However, the v.1 compiled daemon can be downloaded [here.](https://github.com/mattenglund/IOC-Community-Wiki/releases/tag/RaspPi_Daemon_v.1) This guide assumes a fresh install of Raspbian Jessie (do not use Raspian Stretch) [(specifically 07-05-17 Raspian Jessie Lite)](http://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2017-07-05/) and direct access to the Raspberry Pi via ssh connection or direct interaction via terminal. Raspberry Pi security settings are outside the scope of this guide.
