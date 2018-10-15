@@ -102,7 +102,7 @@ Now change the permissions of the iocoind daemon file
 Copy `iocoind` into your `usr/local/bin/` folder with  
 `sudo cp iocoind /usr/local/bin/`
 
-Now we are ready to run the daemon for the first time. Please refer to the above Debian guide now as the process is the same. It is time to create and modify the iocoin.conf file.
+Now we are ready to run the daemon for the first time by typing `iocoind &`. Please refer to the above Debian guide now as the process is the same. Running the daemon creates the ~/.iocoin folder, time to create/modify the iocoin.conf file 
 
 ## Bootstrap Blockchain Files
 Bootstrap files are available from the Wallet Releases as well. The files are labeled IOC-BOOTSTRAP.zip. Before using the bootstrap files or modifying any files, make sure you back up your wallet.dat file securely. To use the bootstrap files, simply close the wallet, stop the daemon, and unzip the files into your installation folder (examples above); overwriting when prompted. Restart the wallet and let the chain sync the rest of the way.
