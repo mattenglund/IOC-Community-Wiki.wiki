@@ -1,5 +1,7 @@
 [I/O Coin Wallet Releases](https://github.com/IOCoin/DIONS/releases)  
 
+[Installation Video Walkthrough](https://www.youtube.com/watch?v=wctiHEhaMUI&t=)
+
 Please reference the github Wallet Releases link above. The Windows 10 wallet file ends with .exe. Download and install the wallet as prompted with the install menus. Below is an example of the default wallet installation folder and file structure. (Username is blacked out)
 ![](https://github.com/mattenglund/wiki-testing/blob/master/windowsinstallfolder.png)
 
