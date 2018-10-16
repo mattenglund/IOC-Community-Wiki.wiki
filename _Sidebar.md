@@ -5,6 +5,7 @@
 * [I/O Digital Foundation](https://github.com/mattenglund/wiki-testing/wiki/IO-Digital-Foundation)
 * [Wallet Guides](https://github.com/mattenglund/wiki-testing/wiki/Wallet-Guides)
 * [Wallet Guide - Windows 10](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-Windows-10)
+* [Wallet Guide - Debian Headless](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-Debian-Headless)
 * [Roadmap](https://github.com/mattenglund/wiki-testing/wiki/Roadmap)
 * [Social Media](https://github.com/mattenglund/wiki-testing/wiki/Social-Media)
 * [Branding Standards and Graphics](https://github.com/mattenglund/wiki-testing/wiki/Branding-Standards-and-Graphics)
