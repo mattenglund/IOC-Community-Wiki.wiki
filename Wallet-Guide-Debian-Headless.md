@@ -76,3 +76,9 @@ ex. `iocoind sendtoaddress idDUb8WvqkG9k2zPn442yWDVEe83HKKDCj 10` *IODigital Fou
 `validateaddress <walletaddress>` - display valid wallet address information
 
 `walletpassphrase <passphrase> <timeout> true` - unlocks wallet for the timeout seconds for staking
+
+## Bootstrap Blockchain Files
+
+[Bootstrap Video Walkthrough](https://www.youtube.com/watch?v=jcfGE7ve0Cg&t=)
+
+Bootstrap files are available from the Wallet Releases as well. The files are labeled IOC-BOOTSTRAP.zip. Before using the bootstrap files or modifying any files, make sure you back up your wallet.dat file securely. To use the bootstrap files, simply close the wallet, stop the daemon, and unzip the files into your installation folder (examples above); overwriting when prompted. Restart the wallet and let the chain sync the rest of the way.
