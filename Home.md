@@ -8,5 +8,6 @@ Quick Links
 
 * [I/O Coin Website](https://iocoin.io)
 * [Official I/O Coin Github](https://github.com/iocoin/DIONS)
+* [I/O Digital YouTube Channel](https://www.youtube.com/channel/UCJ5GyhoieEi18FF9oIOuQKQ/)
 * [Wallet Downloads](https://github.com/IOCoin/DIONS/releases)
 * [Block Explorer](https://chainz.cryptoid.info/ioc/)
