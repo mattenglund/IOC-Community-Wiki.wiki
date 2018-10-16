@@ -10,4 +10,7 @@ The default folder for the daemon (iocoind.exe) is `C:\Program Files (x86)\DIONS
 When using the wallet for the first time, please allow the wallet to pick up connections and sync the blockchain completely before trying to send coins to the wallet. This process can take days to sync the blockchain since it is over four years of history. </p>  
 
 ## Bootstrap Blockchain Files
+
+[Bootstrap Video Walkthrough](https://www.youtube.com/watch?v=jcfGE7ve0Cg&t=)
+
 Bootstrap files are available from the Wallet Releases as well. The files are labeled IOC-BOOTSTRAP.zip. Before using the bootstrap files or modifying any files, make sure you back up your wallet.dat file securely. To use the bootstrap files, simply close the wallet, stop the daemon, and unzip the files into your installation folder (examples above); overwriting when prompted. Restart the wallet and let the chain sync the rest of the way.
