@@ -2,7 +2,7 @@
 
 [Installation Video Walkthrough](https://www.youtube.com/watch?v=wctiHEhaMUI&t=)
 
-Please reference the github Wallet Releases link above. The Windows 10 wallet file ends with .exe. Download and install the wallet as prompted with the install menus. Below is an example of the default wallet installation folder and file structure. (Username is blacked out)
+Please reference the github Wallet Releases link above and the video walkthrough if needed. The Windows 10 wallet file ends with .exe. Download and install the wallet as prompted with the install menus. Below is an example of the default wallet installation folder and file structure. (Username is blacked out)
 ![](https://github.com/mattenglund/wiki-testing/blob/master/windowsinstallfolder.png)
 
 The default folder for the daemon (iocoind.exe) is `C:\Program Files (x86)\DIONS HTML5 Wallet`
