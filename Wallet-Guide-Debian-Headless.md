@@ -1,7 +1,8 @@
 ## Debian Linux (Headless Terminal)
 These steps will help guide you through set up the headless daemon client for the Sirius version in Debian. Debian is officially supported by the project but other distros are not at this time. Community members may be able to help with other distros. Ubuntu 18.04 and Raspberry Pi Raspian Jessie have been confirmed working by the community. Sudo privileges are required.
 
-Update your distro and install required dependencies  
+*Update your distro and install required dependencies*  
+
 `sudo apt-get update && sudo apt-get upgrade && sudo apt-get install build-essential -y && sudo apt-get install libssl-dev -y && sudo apt-get install libdb++-dev -y && sudo apt-get install libboost-all-dev -y && sudo apt-get install libqrencode-dev -y && sudo apt-get install libminiupnpc-dev -y`  
 
 `cd /home/user/Downloads`
