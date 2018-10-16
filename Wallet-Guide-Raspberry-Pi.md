@@ -47,7 +47,7 @@ Sample folder structure after creating the iocoin.conf file.
 
 ![Wallet Folder Structure](https://github.com/mattenglund/wiki-testing/blob/master/debiancap3.png)
 
-Now that the iocoin.conf file has been created, go ahead and start the daemon again with `iocoind`. Now that the daemon is running in the terminal window, reopen a different terminal window. We will work with this new terminal window to interact with the iocoind daemon.
+Now that the iocoin.conf file has been created, go ahead and start the daemon again with `iocoind &`. Now that the daemon is running in the terminal as a background process, we can continue working in the same terminal window.
 
 ## Useful Cli Commands  
 ALWAYS INCLUDE `iocoind` IN FRONT OF COMMAND ex. `iocoind getinfo`
