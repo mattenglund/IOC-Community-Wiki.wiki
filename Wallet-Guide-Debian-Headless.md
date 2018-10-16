@@ -70,11 +70,3 @@ ALWAYS INCLUDE `iocoind` IN FRONT OF COMMAND ex. `iocoind getinfo`
 `validateaddress <walletaddress>` - display valid wallet address information
 
 `walletpassphrase <passphrase> <timeout> true` - unlocks wallet for the timeout seconds for staking
-
-Quick reference list of dependency packages needed prior to installing    
-`sudo apt-get install build-essential`  
-`sudo apt-get install libssl-dev`  
-`sudo apt-get install libdb++-dev`  
-`sudo apt-get install libboost-all-dev`  
-`sudo apt-get install libqrencode-dev`  
-`sudo apt-get install libminiupnpc-dev`
