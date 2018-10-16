@@ -7,6 +7,7 @@
 * [Wallet Guide - Windows 10](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-Windows-10)
 * [Wallet Guide - Debian](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-Debian-Headless)
 * [Wallet Guide - Raspberry Pi](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-Raspberry-Pi)
+* [Wallet Guide - macOS](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-macOS)
 * [Roadmap](https://github.com/mattenglund/wiki-testing/wiki/Roadmap)
 * [Social Media](https://github.com/mattenglund/wiki-testing/wiki/Social-Media)
 * [Branding Standards and Graphics](https://github.com/mattenglund/wiki-testing/wiki/Branding-Standards-and-Graphics)
