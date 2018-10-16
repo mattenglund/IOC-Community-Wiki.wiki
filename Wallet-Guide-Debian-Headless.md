@@ -5,7 +5,7 @@ These steps will help guide you through set up the headless daemon client for th
 
 `sudo apt-get update && sudo apt-get upgrade && sudo apt-get install build-essential -y && sudo apt-get install libssl-dev -y && sudo apt-get install libdb++-dev -y && sudo apt-get install libboost-all-dev -y && sudo apt-get install libqrencode-dev -y && sudo apt-get install libminiupnpc-dev -y`  
 
-`cd /home/user/Downloads`
+`cd /home/username/Downloads` (use your own username)
 
 `wget https://github.com/IOCoin/DIONS/releases/download/DIONS-SIRIUS-v5.0.0.0-g2e0786a/dions-demon-sirius-deb-rl.sh`
 
