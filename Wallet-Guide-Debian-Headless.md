@@ -7,9 +7,9 @@ These steps will help guide you through set up the headless daemon client for th
 
 `cd /home/USERNAME/Downloads` (use your own username)
 
-`wget https://github.com/IOCoin/DIONS/releases/download/DIONS-SIRIUS-v5.0.0.0-g2e0786a/dions-demon-sirius-deb-rl.sh`
+`sudo wget https://github.com/IOCoin/DIONS/releases/download/DIONS-SIRIUS-v5.0.0.0-g2e0786a/dions-demon-sirius-deb-rl.sh`
 
-`chmod +x dions-demon-sirius-deb-rl.sh`
+`sudo chmod +x dions-demon-sirius-deb-rl.sh`
 
 `sudo ./dions-demon-sirius-deb-rl.sh`
 
