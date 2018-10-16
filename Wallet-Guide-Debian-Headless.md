@@ -17,9 +17,9 @@ There will be a feedback message in the terminal stating the daemon was installe
 
 ![](https://github.com/mattenglund/wiki-testing/blob/master/debiancap1.png)
 
-Then run the daemon as a background process so we can continue to work within the same terminal window. Running the daemon will create the folder structures.
+Then run the daemon. Running the daemon will create the folder structures.
 
-`iocoind &`
+`iocoind`
 
 You will be prompted to create an iocoin.conf file with rpcuser and rpcpassword as seen from the terminal feedback. 
 
