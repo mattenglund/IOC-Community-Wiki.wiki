@@ -2,6 +2,8 @@
 
 ### Videos
 
+September 27, 2018 - [I/O Coin Podcast Episode 1](https://www.youtube.com/watch?v=Sruy4BWOV9I)
+
 June 13, 2018 - [I/O Coin New York City Keynote Summary](https://www.youtube.com/watch?v=ubVsF8FxchM)
 
 February 8, 2018 - [I/O Coin North American Bitcoin Conference Keynote Presentation](https://www.youtube.com/watch?v=ztAChlHg-Ow&t=)
