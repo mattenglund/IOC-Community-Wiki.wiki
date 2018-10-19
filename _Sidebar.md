@@ -3,7 +3,6 @@
 * [Project History](https://github.com/mattenglund/wiki-testing/wiki/Project-History)
 * [Technicals](https://github.com/mattenglund/wiki-testing/wiki/Technicals)
 * [I/O Digital Foundation](https://github.com/mattenglund/wiki-testing/wiki/IO-Digital-Foundation)
-* [Wallet Guides](https://github.com/mattenglund/wiki-testing/wiki/Wallet-Guides)
 * [Wallet Guide - Windows 10](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-Windows-10)
 * [Wallet Guide - Debian](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-Debian-Headless)
 * [Wallet Guide - Raspberry Pi](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-Raspberry-Pi)
