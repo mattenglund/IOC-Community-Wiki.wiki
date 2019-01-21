@@ -37,7 +37,7 @@ Download the wallet, open it, and let it sync. Note what install path you have c
 
 1. Press escape within the wallet to pull up the console.  
 2. Type in the script like this (input your wallet path where it says walletpath)  
-   ioget chameleonwp.io walletpath nameoffile.pdf  
+   `ioget chameleonwp.io walletpath nameoffile.pdf`  
 3. For example: `ioget chameleonwp.io C:\Users\matt\Downloads\chameleonwp.pdf` will pull to the Downloads folder.
 
 iocoind --datadir=C:\Users\username\AppData\Roaming\IOCoin\ -xscan
