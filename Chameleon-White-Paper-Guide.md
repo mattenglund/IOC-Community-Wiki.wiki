@@ -29,7 +29,7 @@ To find out what version wallet you're running, open the wallet and press escape
 
 ---FRESH INSTALL OF THE AURORA WALLET VERSION 5.0.0.0-g5729cf1---
 
-If your wallet is installed and synced fully with the blockchain (hover over the wireless symbol and confirm block count with the block explorer**LINK**), go ahead and press escape to bring up the console. This console is very useful for displaying general wallet information as well as dumping/importing private keys.
+If your wallet is installed and synced fully with the blockchain (hover over the wireless symbol and confirm block count with the [block explorer](https://chainz.cryptoid.info/ioc/)), go ahead and press escape to bring up the console. This console is very useful for displaying general wallet information as well as dumping/importing private keys.
 
 ### Fresh Aurora Wallet Install  
 
