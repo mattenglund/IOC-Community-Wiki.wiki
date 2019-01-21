@@ -1,7 +1,6 @@
 ## Chameleon White Paper Download Guide
 
-Windows 10 Chameleon Molecular Ledger white paper published January 19, 2019
-
+### Windows 10 Chameleon Molecular Ledger white paper published January 19, 2019
 
 To prove the document storage and publishing capabilities of the I/O Coin Blockchain, The I/O Digital Foundation published the Chameleon Molecular Ledger white paper in the I/O Coin Blockchain. The white paper could have easily been published on the iocoin.io or iodigital.io websites but that doesn't prove working technology. Everyone with a synced I/O Coin wallet can choose to download the white paper from the chameleonwp.io DIONS (Decentralized Input Output Name Server). It is an alias controlled by the I/O Digital Foundation.
 
