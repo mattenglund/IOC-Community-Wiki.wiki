@@ -19,6 +19,7 @@ Per the installation video, the I/O Coin Blockchain wallet files are located her
 
 BEFORE MODIFYING ANY FILE OR RUNNING SCRIPTS, PLEASE CREATE A BACKUP OF YOUR COMPLETE WALLET FILES FOLDER. THIS MEANS BACKUP THE ENTIRE FOLDER AND KEEP IT IN A SAFE PLACE. IT IS ALSO A GOOD PRACTICE TO DUMP THE PRIVATE KEYS AND KEEP THEM IN A SAFE SPOT. PRIVATE KEYS GUIDE IS FORTHCOMING SOON.
 
+### Script Steps
 This guide is broken down into two sections:
 
 1. The I/O Coin wallet is a fresh install of the aurora version v5.0.0.0-g5729cf1 (still Sirius daemon)
