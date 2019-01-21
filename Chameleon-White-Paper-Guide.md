@@ -50,6 +50,14 @@ If you want to pull the document from the Windows command prompt instead:
 3. Then type `iocoind ioget chameleonwp.io walletpath\nameoffile.pdf`  
    The `iocoind` is needed in front this time because you need to call the daemon through the command prompt. 
 
+### Updating from prior version of wallet to Aurora
+
+If you attempt to pull the white paper now, you may not have the chameleonwp.io DIONS in your list. We need to first update and sync your wallet to the newest version. Just download the newest wallet version and install over the existing wallet. No need to uninstall the prior version. Once you have done that and the blockchain is synced, continue with the steps below.
+
+1. Once synced, close the wallet and stop the daemon.  
+2. Press the Windows key and type in `cmd` to activate the command prompt.  
+3. 
+
 iocoind --datadir=C:\Users\username\AppData\Roaming\IOCoin\ -xscan
 
 ioget chameleonwp.io C:\Users\username\Downloads\chameleonwp.pdf
