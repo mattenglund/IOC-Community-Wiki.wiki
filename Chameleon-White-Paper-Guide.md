@@ -59,8 +59,11 @@ If you attempt to pull the white paper now, you may not have the chameleonwp.io 
 3. Change directory to the daemon directory using this command:  
    `cd C:\Program Files (x86)\DIONS HTML5 WALLET\`  
 4. Type this `iocoind --datadir=C:\Users\username\AppData\Roaming\IOCoin\ -xscan`  
-   It may take a moment or two to get feedback in the command prompt. 
 
-iocoind --datadir=C:\Users\username\AppData\Roaming\IOCoin\ -xscan
+It may take a moment or two to get feedback in the command prompt. It may state your wallet.dat cannot be read and that's fine. Just let the prompt be open and untouched for five minutes. After five minutes, you may close the command prompt and open the I/O Coin wallet and sync again.
 
-ioget chameleonwp.io C:\Users\username\Downloads\chameleonwp.pdf
+5. Press escape to pull up the wallet console and now try to pull the whitepaper again with the command `ioget chameleonwp.io walletpath\nameoffile.pdf`  
+
+If the file size of the .pdf is ~113KB, you've pulled the white paper correctly. Enjoy!
+
+If there are further issues, please join the I/O Coin [Telegram](https://web.telegram.org/#/im?p=@iodigital) and we'll help in any way we can.
