@@ -46,7 +46,7 @@ Download the wallet, open it, and let it sync. Note what install path you have c
 
 If you want to pull the document from the Windows command prompt instead:
 1. Outside the I/O Coin wallet UI, press the Windows key and type `cmd` and hit enter to pull up the command prompt.  
-2. Change directory to the daemon directory with the command `cd C:Program Files (x86)\DIONS HTML5 WALLET\`  
+2. Change directory to the daemon directory with the command `cd C:\Program Files (x86)\DIONS HTML5 WALLET\`  
 3. Then type `iocoind ioget chameleonwp.io walletpath\nameoffile.pdf`  
    The `iocoind` is needed in front this time because you need to call the daemon through the command prompt. 
 
