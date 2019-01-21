@@ -56,7 +56,10 @@ If you attempt to pull the white paper now, you may not have the chameleonwp.io 
 
 1. Once synced, close the wallet and stop the daemon.  
 2. Press the Windows key and type in `cmd` to activate the command prompt.  
-3. 
+3. Change directory to the daemon directory using this command:  
+   `cd C:\Program Files (x86)\DIONS HTML5 WALLET\`  
+4. Run this command `iocoind --datadir=C:\Users\username\AppData\Roaming\IOCoin\ -xscan`  
+   It may take a moment or two to get feedback in the command prompt
 
 iocoind --datadir=C:\Users\username\AppData\Roaming\IOCoin\ -xscan
 
