@@ -17,9 +17,9 @@ By default, the I/O Coin Blockchain daemon files are located here:
 Per the installation video, the I/O Coin Blockchain wallet files are located here:  
 `C:\Users\username\AppData\Roaming\IOCoin`
 
-BEFORE MODIFYING ANY FILE OR RUNNING SCRIPTS, PLEASE CREATE TWO BACKUPS OF YOUR COMPLETE WALLET FILES FOLDER. THIS MEANS BACKUP THE ENTIRE IOCoin FOLDER AND KEEP IT IN A COUPLE SAFE PLACES. IT IS ALSO A GOOD PRACTICE TO DUMP THE PRIVATE KEYS AND KEEP THEM IN A SAFE SPOT. PLEASE REFERENCE THE FOLLOWING LINK TO DUMP YOUR PRIVATE KEYS *CREATE THE PRIVKEY GUIDE*
+BEFORE MODIFYING ANY FILE OR RUNNING SCRIPTS, PLEASE CREATE A BACKUP OF YOUR COMPLETE WALLET FILES FOLDER. THIS MEANS BACKUP THE ENTIRE FOLDER AND KEEP IT IN A SAFE PLACE. IT IS ALSO A GOOD PRACTICE TO DUMP THE PRIVATE KEYS AND KEEP THEM IN A SAFE SPOT. PRIVATE KEYS GUIDE IS FORTHCOMING SOON.
 
-This guide continues with two schenarios:
+This guide is broken down into two sections:
 
 1. The I/O Coin wallet is a fresh install of the aurora version v5.0.0.0-g5729cf1 (still Sirius daemon)
 2. The I/O Coin wallet existed with a previous version and has now needs to be updated to the aurora version v.5.0.0.0-g5729cf1 (still Sirius daemon)
