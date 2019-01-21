@@ -7,6 +7,7 @@
 * [Wallet Guide - Debian](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-Debian-Headless)
 * [Wallet Guide - Raspberry Pi](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-Raspberry-Pi)
 * [Wallet Guide - macOS](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-macOS)
+* [Chameleon White Paper Pull Guide](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Chameleon-White-Paper-Pull-Guide)
 * [Private Key Guide](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Private-Key-Guide)
 * [Roadmap](https://github.com/mattenglund/wiki-testing/wiki/Roadmap)
 * [Social Media](https://github.com/mattenglund/wiki-testing/wiki/Social-Media)
