@@ -6,7 +6,7 @@ To prove the document storage and publishing capabilities of the I/O Coin Blockc
 
 In order to pull the white paper, new users only need to download the latest version of the I/O Coin wallet, sync the blockchain, and input a quick download script. For the community members upgrading their existing wallets from a previous version, please follow and understand this comprehensive guide. Since DIONS names need to be synced as well as the blockchain, there is an additional script that needs to be custom modified for your local individual file paths on your computer. By file paths, those are the:  
 1. wallet daemon file path  
-2. the wallet files path themselves.  
+2. wallet files path themselves  
 
 Sample file paths are explained in detail in the Windows 10 Installation Video linked [here](https://www.youtube.com/watch?v=wctiHEhaMUI&t=). The video is for a prior version of the wallet so make sure you download the latest wallet version from the I/O Coin Github [here](https://github.com/IOCoin/DIONS/releases).
 
