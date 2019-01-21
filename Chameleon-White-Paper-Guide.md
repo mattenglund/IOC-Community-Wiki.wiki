@@ -38,7 +38,7 @@ Download the wallet, open it, and let it sync. Note what install path you have c
 1. Press escape within the wallet to pull up the console.  
 2. Type in the script like this (input your wallet path and file name where it says walletpath\nameoffile.pdf)  
    `ioget chameleonwp.io walletpath\nameoffile.pdf`  
-3. For example: `ioget chameleonwp.io C:\Users\matt\Downloads\chameleonwp.pdf` will pull to the Downloads folder. The filesize is ~113KB and is in .pdf format. Enjoy!  
+3. For example: `ioget chameleonwp.io C:\Users\matt\Downloads\chameleonwp.pdf` will pull to the Downloads folder. The filesize is ~113KB and is in .pdf format. If the document is 0KB, you'll need to reference the script below and do an -xscan for DIONS names and try to pull again afterwards.  
 
 `ioget` is the command  
 `chameleonwp.io` is the DIONS  
