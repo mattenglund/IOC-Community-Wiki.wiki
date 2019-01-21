@@ -59,7 +59,7 @@ If you attempt to pull the white paper now, you may not have the chameleonwp.io 
 3. Change directory to the daemon directory using this command:  
    `cd C:\Program Files (x86)\DIONS HTML5 WALLET\`  
 4. Type this `iocoind --datadir=C:\Users\username\AppData\Roaming\IOCoin\ -xscan`  
-   It may take a moment or two to get feedback in the command prompt
+   It may take a moment or two to get feedback in the command prompt. 
 
 iocoind --datadir=C:\Users\username\AppData\Roaming\IOCoin\ -xscan
 
