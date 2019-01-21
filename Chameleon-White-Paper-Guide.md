@@ -7,11 +7,11 @@ To prove the document storage and publishing capabilities of the I/O Coin Blockc
 
 In order to download the white paper, new users only need to download the latest version of the I/O Coin wallet, sync the blockchain, and input a quick download script. For the community me$
 
-By default, the I/O Coin Blockchain daemon files are located here:
-'C:Program Files (x86)\DIONS HTML5 Wallet'
+By default, the I/O Coin Blockchain daemon files are located here:  
+`C:Program Files (x86)\DIONS HTML5 Wallet`
 
-Per the installation video, the I/O Coin Blockchain wallet files are located here:
-'C:\Users\username\AppData\Roaming\IOCoin'
+Per the installation video, the I/O Coin Blockchain wallet files are located here:  
+`C:\Users\username\AppData\Roaming\IOCoin`
 
 BEFORE MODIFYING ANY FILE OR RUNNING SCRIPTS, PLEASE CREATE TWO BACKUPS OF YOUR COMPLETE WALLET FILES FOLDER. THIS MEANS BACKUP THE ENTIRE FOLDER AND KEEP IT IN A COUPLE SAFE PLACES.
 
