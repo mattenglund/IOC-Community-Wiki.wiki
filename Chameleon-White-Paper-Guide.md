@@ -25,7 +25,7 @@ This guide is broken down into two sections:
 1. The I/O Coin wallet is a fresh install of the aurora version v5.0.0.0-g5729cf1
 2. The I/O Coin wallet existed with a previous version and now needs to be updated to the aurora version v.5.0.0.0-g5729cf1
 
-To find out what version wallet you're running, open the wallet and press escape to bring up the console. Type 'getinfo'
+To find out what version wallet you're running, open the wallet and press escape to bring up the console. Type `getinfo`. The wallet will still display Sirius because that is still the daemon version. Just be aware.
 
 ---FRESH INSTALL OF THE AURORA WALLET VERSION 5.0.0.0-g5729cf1---
 
