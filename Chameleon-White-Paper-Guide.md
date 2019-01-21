@@ -12,7 +12,7 @@ Sample file paths are explained in detail in the Windows 10 Installation Video l
 
 ### Default File Paths
 By default, the I/O Coin Blockchain daemon files are located here:  
-`C:Program Files (x86)\DIONS HTML5 Wallet`
+`C:\Program Files (x86)\DIONS HTML5 Wallet`
 
 Per the installation video, the I/O Coin Blockchain wallet files are located here:  
 `C:\Users\username\AppData\Roaming\IOCoin`
