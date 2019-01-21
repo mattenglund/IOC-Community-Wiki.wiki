@@ -37,8 +37,13 @@ Download the wallet, open it, and let it sync. Note what install path you have c
 
 1. Press escape within the wallet to pull up the console.  
 2. Type in the script like this (input your wallet path where it says walletpath)  
-   `ioget chameleonwp.io walletpath nameoffile.pdf`  
-3. For example: `ioget chameleonwp.io C:\Users\matt\Downloads\chameleonwp.pdf` will pull to the Downloads folder. The filesize is ~113KB and is in .pdf format. Enjoy!
+   `ioget chameleonwp.io walletpath\nameoffile.pdf`  
+3. For example: `ioget chameleonwp.io C:\Users\matt\Downloads\chameleonwp.pdf` will pull to the Downloads folder. The filesize is ~113KB and is in .pdf format. Enjoy!  
+
+`ioget` is the command  
+`chameleonwp.io` is the DIONS
+`walletpath\nameoffile.pdf` is the file path and name of document you'll need to input  
+
 
 iocoind --datadir=C:\Users\username\AppData\Roaming\IOCoin\ -xscan
 
