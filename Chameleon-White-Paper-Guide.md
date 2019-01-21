@@ -7,6 +7,7 @@ To prove the document storage and publishing capabilities of the I/O Coin Blockc
 
 In order to download the white paper, new users only need to download the latest version of the I/O Coin wallet, sync the blockchain, and input a quick download script. For the community members upgrading their existing wallets from a previous version, please follow and understand this comprehensive guide. Since DIONS need to be synced as well as the blockchain, there is an additional script that needs to be custom modified for your local individual file paths on your computer. By file paths, those are the 1. wallet daemon file path and 2. the wallet files path themselves. Sample file paths are explained in detail in the Windows 10 Installation Video linked here (LINK TO THE WINDOWS 10 INSTALLTION VIDEO)
 
+### Default File Paths
 By default, the I/O Coin Blockchain daemon files are located here:  
 `C:Program Files (x86)\DIONS HTML5 Wallet`
 
