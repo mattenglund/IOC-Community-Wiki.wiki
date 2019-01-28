@@ -2,7 +2,7 @@
 
 ### Crypto Currency Advice
 
-Dumping the private key of a wallet is extremely useful and should be a practice of any user within the crypto currency space. This advice isn't just for I/O Coin wallet users: it is for every single wallet the user administers his or herself. Please take an hour to familiarize yourself with this process to ensure your coins' safety. Never share your private keys with anyone. The I/O Coin team will never request your private keys so please don't get scammed!
+Dumping the private key of a wallet is extremely important and should be a practice of any user within the crypto currency space. This advice isn't just for I/O Coin wallet users: it is for every single wallet the user administers his or herself. Please take an hour to familiarize yourself with this process to ensure your coins' safety. Never share your private keys with anyone. The I/O Coin team will never request your private keys so please don't get scammed!
 
 ### Getting Started
 
