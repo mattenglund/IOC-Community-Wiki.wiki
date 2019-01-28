@@ -8,7 +8,7 @@
 * [Wallet Guide - Raspberry Pi](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-Raspberry-Pi)
 * [Wallet Guide - macOS](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-macOS)
 * [Chameleon White Paper Guide](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Chameleon-White-Paper-Guide)
-* [Private Key Guide](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Private-Key-Guide)
+* [Private Key Backup Guide](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Private-Backup-Key-Guide)
 * [Roadmap](https://github.com/mattenglund/wiki-testing/wiki/Roadmap)
 * [Social Media](https://github.com/mattenglund/wiki-testing/wiki/Social-Media)
 * [Branding Standards and Graphics](https://github.com/mattenglund/wiki-testing/wiki/Branding-Standards-and-Graphics)
