@@ -11,10 +11,10 @@ The Raspberry Pi does not have an officially supported release from the core tea
 
 Download the daemon at the link above with the following command. This will download the daemon zip file into your `/home/USERNAME` folder. Usually it is home/pi if you've not created a new user account on your pi.
 
-`cd && sudo wget https://github.com/mattenglund/IOC-Community-Wiki/releases/download/RaspPi_Daemon_v.1/ioc_rasppi_daemon_sirius_v.1_10-15-18.zip`
+`cd && sudo wget https://github.com/mattenglund/IOC-Community-Wiki/releases/download/Aurora/ioc_rasppi_daemon_sirius_aurora_02-26-19.tar.gz`
 
-Unzip the zip file by using  
-`unzip ioc_rasppi_daemon_sirius_v.1_10-15-18.zip`
+Unzip the tarball file by using  
+`tar -xzf ioc_rasppi_daemon_sirius_aurora_02-26-19.tar.gz`
 
 Now change the permissions of the iocoind daemon file  
 `sudo chmod 777 iocoind`
