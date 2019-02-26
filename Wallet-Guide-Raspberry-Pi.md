@@ -13,7 +13,7 @@ Download the daemon at the link above with the following command. This will down
 
 `cd && sudo wget https://github.com/mattenglund/IOC-Community-Wiki/releases/download/Aurora/ioc_rasppi_daemon_sirius_aurora_02-26-19.tar.gz`
 
-Unzip the tarball file by using  
+Unarchive the tarball file by using  
 `tar -xzf ioc_rasppi_daemon_sirius_aurora_02-26-19.tar.gz`
 
 Now change the permissions of the iocoind daemon file  
