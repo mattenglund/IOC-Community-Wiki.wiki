@@ -3,7 +3,7 @@ All I/O Coin wallet installation files can be found within the I/O Coin Github [
 We're hoping the guides will help carry you through the installation processes. If there are troubleshooting questions, please visit our [Telegram Support Channel.](https://web.telegram.org/#/im?p=@iodigitalsupport) 
 
 ## Raspberry Pi 3 (Headless Terminal)
-The Raspberry Pi does not have an officially supported release from the core team. However, the v.1 compiled daemon can be downloaded [here.](https://github.com/mattenglund/IOC-Community-Wiki/releases/tag/RaspPi_Daemon_v.1) This guide assumes a fresh install of Raspbian Jessie (do not use Raspian Stretch) [(specifically 07-05-17 Raspian Jessie Lite)](http://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2017-07-05/) and direct access to the Raspberry Pi via ssh connection or direct interaction via terminal. Raspberry Pi security settings are outside the scope of this guide. The daemon can also be compiled from source.
+The Raspberry Pi does not have an officially supported release from the core team. However, the Aurora compiled daemon can be downloaded [here.](https://github.com/mattenglund/IOC-Community-Wiki/releases/tag/Aurora) This guide assumes a fresh install of Raspbian Jessie (do not use Raspian Stretch) [(specifically 07-05-17 Raspian Jessie Lite)](http://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2017-07-05/) and direct access to the Raspberry Pi via ssh connection or direct interaction via terminal. Raspberry Pi security settings are outside the scope of this guide. The daemon can also be compiled from source.
 
 *Begin by updating your raspberry pi and installing the required dependencies. This will take a ~15-20 minutes*  
 
