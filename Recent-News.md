@@ -22,4 +22,4 @@ February 22, 2018 - [Blockbid Cryptocurrency Exchange: Official Beta Launch & Co
 
 ### Interviews
 
-August 3, 2018 - [Crypto Pulse Podcast with I/O Coin Founder Joel Bosh](https://www.cryptopulse.co.uk/episode-47/)
+August 3, 2018 - [Crypto Pulse Podcast with I/O Coin Founder Joel Bosch](https://www.cryptopulse.co.uk/episode-47/)
