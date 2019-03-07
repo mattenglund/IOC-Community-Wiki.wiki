@@ -2,6 +2,8 @@
 
 ### Videos
 
+January 19, 2019 - [I/O Coin Bitcoin Miami Conference Chameleon Announcement](https://www.youtube.com/watch?v=r1TEnqrhfJA)
+
 September 27, 2018 - [I/O Coin Podcast Episode 1 with Joel and Derek](https://www.youtube.com/watch?v=Sruy4BWOV9I)
 
 June 13, 2018 - [I/O Coin New York City Keynote Summary](https://www.youtube.com/watch?v=ubVsF8FxchM)
