@@ -11,10 +11,8 @@ In order to pull the white paper, new users only need to download the latest ver
 Sample file paths are explained in detail in the Windows 10 Installation Video linked [here](https://www.youtube.com/watch?v=wctiHEhaMUI&t=). The video is for a prior version of the wallet so make sure you download the latest wallet version from the I/O Coin Github [here](https://github.com/IOCoin/DIONS/releases).
 
 ### Default File Paths
-By default, the I/O Coin Blockchain daemon files are located here:  
-`C:\Program Files (x86)\DIONS HTML5 Wallet`
-
 By default, the I/O Coin Blockchain daemon files are located here:
+
 ~~~ sh
 C:\Program Files (x86)\DIONS HTML5 Wallet
 ~~~
