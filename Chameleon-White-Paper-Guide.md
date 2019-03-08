@@ -17,8 +17,11 @@ By default, the I/O Coin Blockchain daemon files are located here:
 C:\Program Files (x86)\DIONS HTML5 Wallet
 ~~~
 
-Per the installation video, the I/O Coin Blockchain wallet files are located here:  
-`C:\Users\username\AppData\Roaming\IOCoin`
+Per the installation video, the I/O Coin Blockchain wallet files are located here:
+
+~~~ sh
+C:\Users\username\AppData\Roaming\IOCoin
+~~~
 
 BEFORE MODIFYING ANY FILE OR RUNNING SCRIPTS, PLEASE CREATE A BACKUP OF YOUR COMPLETE WALLET FILES FOLDER. THIS MEANS BACKUP THE ENTIRE FOLDER AND KEEP IT IN A SAFE PLACE. IT IS ALSO A GOOD PRACTICE TO DUMP THE PRIVATE KEYS AND KEEP THEM IN A SAFE SPOT. PRIVATE KEYS GUIDE IS FORTHCOMING SOON.
 
