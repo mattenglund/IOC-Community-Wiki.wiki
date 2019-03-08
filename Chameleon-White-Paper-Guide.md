@@ -52,7 +52,8 @@ $ ioget chameleonwp.io walletpath\nameoffile.pdf
 `chameleonwp.io` is the DIONS  
 `walletpath\nameoffile.pdf` is the file path and name of document you'll need to input  
 
-If you want to pull the document from the Windows command prompt instead:
+If you want to pull the document from the Windows command prompt instead  
+
 1. Outside the I/O Coin wallet UI, press the Windows key and type `cmd` and hit enter to pull up the command prompt.  
 2. Change directory to the daemon directory with the command: 
 ~~~ sh
@@ -76,7 +77,7 @@ $ cd C:\Program Files (x86)\DIONS HTML5 WALLET\
 ~~~
 4. Type this:
 ~~~ sh
-$ iocoind --datadir=C:\Users\username\AppData\Roaming\IOCoin\ -xscan`  
+$ iocoind --datadir=C:\Users\username\AppData\Roaming\IOCoin\ -xscan  
 ~~~
 
 It may take a moment or two to get feedback in the command prompt. It may state your wallet.dat cannot be read and that's fine. Just let the prompt be open and untouched for five minutes. After five minutes, you may close the command prompt and open the I/O Coin wallet and sync again.
