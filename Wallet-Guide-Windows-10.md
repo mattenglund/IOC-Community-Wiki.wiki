@@ -8,7 +8,12 @@ Please reference the github Wallet Releases link above and the video walkthrough
 ![](https://github.com/mattenglund/wiki-testing/blob/master/windowsinstallfolder.png)
 
 The default folder for the daemon (iocoind.exe) is:  
-`C:\Program Files (x86)\DIONS HTML5 Wallet`
+
+**`C:\Program Files (x86)\DIONS HTML5 Wallet`**
+
+The default folder for the wallet files is:  
+
+**`C:\Users\username\AppData\Roaming\IOCoin`**  
 
 When using the wallet for the first time, please allow the wallet to pick up connections and sync the blockchain completely before trying to send coins to the wallet. This process can take days to sync the blockchain since it is over four years of history. </p>  
 
