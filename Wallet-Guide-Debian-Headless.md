@@ -66,7 +66,7 @@ ALWAYS INCLUDE `iocoind` IN FRONT OF COMMAND ex. `iocoind getinfo`
 `backupwallet <folder path>` - creates backup wallet.dat file at specific folder location  
 ex. `iocoind backupwallet /home/matt/Downloads`
 
-`dumpprivkey <walletaddress>` - displays private key within terminal
+`dumpwallet <filepath/filename.txt>` - displays private key within terminal
 
 `getnewaddress` - generates new address
 
