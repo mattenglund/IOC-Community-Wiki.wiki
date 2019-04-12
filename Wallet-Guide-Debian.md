@@ -4,7 +4,7 @@ This is the home of the Debian guide and placeholder for the DebianGUI VPS insta
 All I/O Coin wallet installation files can be found within the I/O Coin Github [Wallet Releases.](https://github.com/IOCoin/DIONS/releases) The official releases are Windows 10, Mac OSX Mojave, and Debian Linux. The most current bootstrap files are also located at the wallet link above.</p>
 We're hoping the guides will help carry you through the installation processes. If there are troubleshooting questions, please visit our [Telegram Support Channel.](https://web.telegram.org/#/im?p=@iodigitalsupport) 
 
-## Debian Linux 
+## Installation 
 These steps will help guide you through set up the wallet for the Sirius version in Debian. Debian is officially supported by the project but other distros are not at this time. Community members may be able to help with other distros. Ubuntu 18.04 and Raspberry Pi Raspian Jessie (both headless: see headless guide) have been confirmed working by the community. Sudo privileges are required.
 
 *Update your distro and install required dependencies*  
@@ -69,7 +69,13 @@ iocoind &
 ```
 Now that the daemon is running in the terminal as a background process, we can continue working in the same terminal window. At this time, the daemon is starting to sync the whole blockchain from the beginning. You can run the `top` command just to make sure iocoind is running. Press q to exit top.
 
-The first command you should use to check if the blockchain is syncing is `iocoind getinfo`. This command will display all the important information about the daemon. You can see connections and blocks coming in.
+## Debian Wallet GUI
+
+At this point, you can choose to run the Debian wallet headless or use the traditional wallet graphical interface. The graphical interface file is located in the `/opt/dions/` directory.
+
+INSERT IOCDEBIANOPT.PNG HERE------------------
+
+(https://github.com/mattenglund/wiki-testing/blob/master/debianopt.png)
 
 Also, you can run `tail -f ~/.iocoin/debug.log` at any time to see realtime information. Press ctrl + c to stop tail.
 
