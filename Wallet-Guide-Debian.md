@@ -83,7 +83,7 @@ Terminal Command:
 ```
 or
 
-File Manager program navigation
+File Manager program navigation. Double click on the file called iocoin-html5-wallet-2.0.0-x86_64.AppImage
 ![Debian Click Wallet](https://github.com/mattenglund/wiki-testing/blob/master/debianfmgui.png)
 
 When you open the wallet for the first time, click New/Import Wallet. Then navigate to the `.iocoin` directory. directories beginning with a . are hidden directories within a linux environment. At the next screen, right click in the directory window and select "Show Hidden Files". Then just single left click on the .iocoin directory and press ok. The file path is:
