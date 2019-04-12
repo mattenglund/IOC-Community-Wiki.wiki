@@ -4,7 +4,7 @@
 * [Technicals](https://github.com/mattenglund/wiki-testing/wiki/Technicals)
 * [I/O Digital Foundation](https://github.com/mattenglund/wiki-testing/wiki/IO-Digital-Foundation)
 * [Wallet Guide - Windows 10](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-Windows-10)
-* [Wallet Guide - Debian](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-Debian-Headless)
+* [Wallet Guide - Debian](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-Debian)
 * [Wallet Guide - Raspberry Pi](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-Raspberry-Pi)
 * [Wallet Guide - macOS](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Wallet-Guide-macOS)
 * [Chameleon White Paper Guide](https://github.com/mattenglund/IOC-Community-Wiki/wiki/Chameleon-White-Paper-Guide)
