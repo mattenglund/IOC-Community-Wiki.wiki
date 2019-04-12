@@ -12,14 +12,18 @@ These steps will help guide you through set up the wallet for the Sirius version
 ```bash
 sudo apt-get update && sudo apt-get upgrade && sudo apt-get install build-essential -y && sudo apt-get install libssl-dev -y && sudo apt-get install libdb++-dev -y && sudo apt-get install libboost-all-dev -y && sudo apt-get install libqrencode-dev -y && sudo apt-get install libminiupnpc-dev -y
 ```  
-
-**`cd /home/USERNAME/Downloads`** (use your own username)
-
-**`sudo wget https://github.com/IOCoin/DIONS/releases/download/DIONS-SIRIUS-v5.0.0.0-g5729cf1/dions-aurora-deb.sh`**
-
-**`sudo chmod +x dions-aurora-deb.sh`**
-
-**`sudo ./dions-aurora-deb.sh`**
+```bash
+cd /home/USERNAME/Downloads`** (use your own username)
+```
+```bash
+sudo wget https://github.com/IOCoin/DIONS/releases/download/DIONS-SIRIUS-v5.0.0.0-g5729cf1/dions-aurora-deb.sh`
+```
+```bash
+**`sudo chmod +x dions-aurora-deb.sh`
+```
+```bash
+**`sudo ./dions-aurora-deb.sh`
+```
 
 There will be a feedback message in the terminal stating the daemon was installed as sampled in the picture. Screenshots reference Ragnorok version but are similar for newer versions.
 
