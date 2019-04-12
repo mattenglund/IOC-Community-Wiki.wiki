@@ -48,7 +48,7 @@ Create the iocoin.conf file using nano. Copy and paste the rpcuser and rpcpasswo
 ```bash
 sudo nano /home/USERNAME/.iocoin/iocoin.conf
 ```
-While in the nano text editor, input your user and password information. Please create a user and your own password. Also, input the supernode information as seen in the sample screenshot below.
+While in the nano text editor, input your user and password information. Please create a user and your own password. Also, input the supernode information as seen in the sample screenshot below. After we open the wallet for the first time and `encryptwallet`, you can change your wallet password.
 ```bash
 rpcuser=iocoinrpc  
 rpcpassword=<yourownpassword>  
