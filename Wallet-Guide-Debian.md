@@ -69,13 +69,22 @@ iocoind &
 ```
 Now that the daemon is running in the terminal as a background process, we can continue working in the same terminal window. At this time, the daemon is starting to sync the whole blockchain from the beginning. You can run the `top` command just to make sure iocoind is running. Press q to exit top.
 
-## Debian Wallet GUI
+## Debian Wallet Graphical User Interface (GUI)
 
-At this point, you can choose to run the Debian wallet headless or use the traditional wallet graphical interface. The graphical interface file is located in the `/opt/dions/` directory.
-
-INSERT IOCDEBIANOPT.PNG HERE------------------
+At this point, you can choose to run the Debian wallet headless or use the traditional wallet graphical user interface. The graphical interface file is located in the `/opt/dions/` directory.
 
 ![Debian Opt Directory](https://github.com/mattenglund/wiki-testing/blob/master/debianopt.png)
+
+*Run the wallet either through terminal or by double clicking on the file in the File Manager.*
+
+```bash
+./iocoin-html5-wallet-2.0.0-x86_64.AppImage
+```
+or
+
+FILE MANAGER SCREENSHOT HERE-----------------------
+
+![Debian Click Wallet](https://github.com/mattenglund/wiki-testing/blob/master/debianfmgui.png)
 
 Also, you can run `tail -f ~/.iocoin/debug.log` at any time to see realtime information. Press ctrl + c to stop tail.
 
