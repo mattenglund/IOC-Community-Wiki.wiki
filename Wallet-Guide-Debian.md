@@ -45,8 +45,9 @@ You will be prompted to create an iocoin.conf file with rpcuser and rpcpassword 
 
 Create the iocoin.conf file using nano. Copy and paste the rpcuser and rpcpassword into the iocoin.conf file.
 
-**`sudo nano /home/USERNAME/.iocoin/iocoin.conf`**
-
+```bash
+sudo nano /home/USERNAME/.iocoin/iocoin.conf
+```
 While in the nano text editor, input your user and password information. Please create a user and your own password. Also, input the supernode information as seen in the sample screenshot below.
 
 **`rpcuser=<yourownuser>`**  
