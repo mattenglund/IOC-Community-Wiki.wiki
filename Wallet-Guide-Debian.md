@@ -75,7 +75,7 @@ At this point, you can choose to run the Debian wallet headless or use the tradi
 
 INSERT IOCDEBIANOPT.PNG HERE------------------
 
-(https://github.com/mattenglund/wiki-testing/blob/master/debianopt.png)
+![Debian Opt Directory](https://github.com/mattenglund/wiki-testing/blob/master/debianopt.png)
 
 Also, you can run `tail -f ~/.iocoin/debug.log` at any time to see realtime information. Press ctrl + c to stop tail.
 
