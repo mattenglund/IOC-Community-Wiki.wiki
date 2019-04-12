@@ -86,8 +86,10 @@ FILE MANAGER SCREENSHOT HERE-----------------------
 
 ![Debian Click Wallet](https://github.com/mattenglund/wiki-testing/blob/master/debianfmgui.png)
 
-Also, you can run `tail -f ~/.iocoin/debug.log` at any time to see realtime information. Press ctrl + c to stop tail.
-
+When you open the wallet for the first time, click New/Import Wallet. Then navigate to the `.iocoin` directory. directories beginning with a . are hidden directories within a linux environment. At the next screen, right click in the directory window and select "Show Hidden Files". Then just single left click on the .iocoin directory and press ok. The file path is:
+```bash
+/home/username/.iocoin
+```
 ## Bootstrap Blockchain Files
 
 [Bootstrap Video Walkthrough](https://www.youtube.com/watch?v=jcfGE7ve0Cg&t=)
