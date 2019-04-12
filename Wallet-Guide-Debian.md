@@ -25,7 +25,7 @@ There will be a feedback message in the terminal stating the daemon was installe
 
 Then run the daemon. Running the daemon will create the folder structures.
 
-`iocoind`
+**`iocoind`**
 
 You will be prompted to create an iocoin.conf file with rpcuser and rpcpassword as seen from the terminal feedback. 
 
@@ -33,16 +33,16 @@ You will be prompted to create an iocoin.conf file with rpcuser and rpcpassword 
 
 Create the iocoin.conf file using nano. Copy and paste the rpcuser and rpcpassword into the iocoin.conf file.
 
-`sudo nano /home/USERNAME/.iocoin/iocoin.conf`
+**`sudo nano /home/USERNAME/.iocoin/iocoin.conf`**
 
 While in the nano text editor, input your user and password information. Please create a user and your own password. Also, input the supernode information as seen in the sample screenshot below.
 
-`rpcuser=<yourownuser>`  
-`rpcpassword=<yourownpassword>`  
+**`rpcuser=<yourownuser>`  **
+**`rpcpassword=<yourownpassword>`  **
 
-`addnode=amer.supernode.iocoin.io`  
-`addnode=emea.supernode.iocoin.io`  
-`addnode=apac.supernode.iocoin.io`
+**`addnode=amer.supernode.iocoin.io`  **
+**`addnode=emea.supernode.iocoin.io`  **
+**`addnode=apac.supernode.iocoin.io`**
 
 ![](https://github.com/mattenglund/IOC-Community-Wiki/blob/master/iocoinconf.PNG)
 
