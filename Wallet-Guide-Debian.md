@@ -1,0 +1,1 @@
+This is the home of the Debian GUI guide and placeholder for the DebianGUI VPS installation video
