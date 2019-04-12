@@ -12,19 +12,19 @@ These steps will help guide you through set up the wallet for the Sirius version
 ```bash
 sudo apt-get update && sudo apt-get upgrade && sudo apt-get install build-essential -y && sudo apt-get install libssl-dev -y && sudo apt-get install libdb++-dev -y && sudo apt-get install libboost-all-dev -y && sudo apt-get install libqrencode-dev -y && sudo apt-get install libminiupnpc-dev -y
 ```  
-*Change your directory to your Downloads folder*
+*Change your directory to your Downloads folder.*
 ```bash
 cd /home/USERNAME/Downloads
 ```  
-*Download the wallet release script. Check github for latest version*
+*Download the wallet release script. Verify on github latest version.*
 ```bash
 sudo wget https://github.com/IOCoin/DIONS/releases/download/DIONS-SIRIUS-v5.0.0.0-g5729cf1/dions-aurora-deb.sh`
 ```
-*Grant the script read, write, execute permissions*
+*Grant the script read, write, execute permissions.*
 ```bash
 sudo chmod +x dions-aurora-deb.sh
 ```
-*Run the wallet script*
+*Run the wallet script.*
 ```bash
 sudo ./dions-aurora-deb.sh
 ```
