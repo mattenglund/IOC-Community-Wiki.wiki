@@ -49,14 +49,14 @@ Create the iocoin.conf file using nano. Copy and paste the rpcuser and rpcpasswo
 sudo nano /home/USERNAME/.iocoin/iocoin.conf
 ```
 While in the nano text editor, input your user and password information. Please create a user and your own password. Also, input the supernode information as seen in the sample screenshot below.
+```bash
+rpcuser=iocoinrpc  
+rpcpassword=<yourownpassword>  
 
-**`rpcuser=<yourownuser>`**  
-**`rpcpassword=<yourownpassword>`**  
-
-**`addnode=amer.supernode.iocoin.io`**  
-**`addnode=emea.supernode.iocoin.io`**  
-**`addnode=apac.supernode.iocoin.io`**  
-
+addnode=amer.supernode.iocoin.io  
+addnode=emea.supernode.iocoin.io  
+addnode=apac.supernode.iocoin.io  
+```
 ![](https://github.com/mattenglund/IOC-Community-Wiki/blob/master/iocoinconf.PNG)
 
 Sample folder structure after creating the iocoin.conf file.
