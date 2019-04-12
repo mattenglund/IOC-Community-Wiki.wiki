@@ -48,7 +48,7 @@ Create the iocoin.conf file using nano. Copy and paste the rpcuser and rpcpasswo
 ```bash
 sudo nano /home/USERNAME/.iocoin/iocoin.conf
 ```
-While in the nano text editor, input your user and password information. Please create a user and your own password. Also, input the supernode information as seen in the sample screenshot below. After we open the wallet for the first time and `encryptwallet`, you can change your wallet password.
+While in the nano text editor, input your user and password information. Please create a user and your own password. Also, input the supernode information as seen in the sample screenshot below. After we open the wallet for the first time and `encryptwallet` you can change your wallet password.
 ```bash
 rpcuser=iocoinrpc  
 rpcpassword=<yourownpassword>  
@@ -63,7 +63,11 @@ Sample folder structure after creating the iocoin.conf file.
 
 ![Wallet Folder Structure](https://github.com/mattenglund/wiki-testing/blob/master/debiancap3.png)
 
-The iocoin.conf file has been created, go ahead and start the daemon again with `iocoind &`. Now that the daemon is running in the terminal as a background process, we can continue working in the same terminal window. At this time, the daemon is starting to sync the whole blockchain from the beginning. You can run the `top` command just to make sure iocoind is running. Press q to exit top.
+The iocoin.conf file has been created, go ahead and start the daemon again. 
+```bash
+iocoind &
+```
+Now that the daemon is running in the terminal as a background process, we can continue working in the same terminal window. At this time, the daemon is starting to sync the whole blockchain from the beginning. You can run the `top` command just to make sure iocoind is running. Press q to exit top.
 
 The first command you should use to check if the blockchain is syncing is `iocoind getinfo`. This command will display all the important information about the daemon. You can see connections and blocks coming in.
 
