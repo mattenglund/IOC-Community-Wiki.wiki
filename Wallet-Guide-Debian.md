@@ -90,6 +90,12 @@ When you open the wallet for the first time, click New/Import Wallet. Then navig
 ```bash
 /home/username/.iocoin
 ```
+Once you confirm the folder, the I/O Coin logo will pulse while the daemon and wallet get started. After it is ready, the wallet will open and it should start syncing and picking up connections immediately.
+
+PLEASE LET THE WALLET SYNC COMPLETELY TO THE CURRENT BLOCK BEFORE TRANSFERRING COINS
+
+![Debian GUI Wallet](https://github.com/mattenglund/wiki-testing/blob/master/debiangui.png)
+
 ## Bootstrap Blockchain Files
 
 [Bootstrap Video Walkthrough](https://www.youtube.com/watch?v=jcfGE7ve0Cg&t=)
