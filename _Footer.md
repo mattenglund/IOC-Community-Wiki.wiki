@@ -1,1 +1,1 @@
-[Twitter](https://twitter.com/ioc_iocoin) | [Telegram](https://web.telegram.org/#/im?p=@iocoin_official) | [Discord](https://discordapp.com/channels/308522156286017547/308522156286017547)
+[Twitter](https://twitter.com/iocoin_ioc) | [Telegram](https://web.telegram.org/#/im?p=@iocoin_official) | [Discord](https://discordapp.com/channels/308522156286017547/308522156286017547)
