@@ -64,7 +64,7 @@ ALWAYS INCLUDE `./iocoind` IN FRONT OF COMMAND ex. `./iocoind getinfo`
 
 `stop` - stop the daemon
 
-`encryptwallet mypassword` - encrypts the wallet and sets the password for the wallet
+`encryptwallet mypassphrase` - encrypts the wallet and sets the password for the wallet
 
 `walletpassphrase <passphrase> <timeout> true` - unlocks wallet for the timeout seconds for staking
 
