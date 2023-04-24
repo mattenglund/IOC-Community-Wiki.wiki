@@ -66,6 +66,8 @@ ALWAYS INCLUDE `./iocoind` IN FRONT OF COMMAND ex. `./iocoind getinfo`
 
 `encryptwallet mypassword` - encrypts the wallet and sets the password for the wallet
 
+`walletpassphrase <passphrase> <timeout> true` - unlocks wallet for the timeout seconds for staking
+
 `getinfo` - get complete chain information
 
 `backupwallet <folder path>` - creates backup wallet.dat file at specific folder location  
@@ -83,5 +85,3 @@ ex. `iocoind backupwallet /home/matt/Downloads`
 ex. `iocoind sendtoaddress idDUb8WvqkG9k2zPn442yWDVEe83HKKDCj 10` *IODigital Foundation donation address*
 
 `validateaddress <walletaddress>` - display valid wallet address information
-
-`walletpassphrase <passphrase> <timeout> true` - unlocks wallet for the timeout seconds for staking
