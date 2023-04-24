@@ -58,11 +58,13 @@ The first command you should use to check if the blockchain is syncing is `iocoi
 Also, you can run `tail -f ~/.iocoin/debug.log` at any time to see realtime information. Press ctrl + c to stop tail.
 
 ## Useful Cli Commands  
-ALWAYS INCLUDE `iocoind` IN FRONT OF COMMAND ex. `iocoind getinfo`
+ALWAYS INCLUDE `./iocoind` IN FRONT OF COMMAND ex. `./iocoind getinfo`
 
 `iocoind &` - start the daemon as background process
 
 `stop` - stop the daemon
+
+`encryptwallet mypassword` - encrypts the wallet and sets the password for the wallet
 
 `getinfo` - get complete chain information
 
