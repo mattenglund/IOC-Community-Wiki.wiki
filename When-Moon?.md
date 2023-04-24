@@ -1,1 +1,1 @@
-![](https://media.giphy.com/media/ADr35Z4TvATIc/giphy.gif)
+![](https://giphy.com/gifs/gerryandersontv-captain-scarlet-captainscarlet-blue-m9dGEcjFj4ogiikpzO)
